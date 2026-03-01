@@ -1,0 +1,4 @@
+image:
+  repository: ghcr.io
+  name: ""  # задаётся в workflow: owner/repo/image
+  tag: ""   # задаётся в workflow: sha или tag
